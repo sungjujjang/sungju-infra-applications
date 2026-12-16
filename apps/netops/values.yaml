@@ -8,7 +8,7 @@ service:
 
 image:
   repository: sungjujjang/netops
-  tag: "latest"
+  tag: "20261216-144407"
   pullPolicy: IfNotPresent
 
 ingress:
