@@ -1,0 +1,11 @@
+# Application
+replicaCount: 1
+
+image:
+  repository: sungjujjang/netops
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+ingress:
+  enabled: true
+  host: "netops.sungju.xyz"
