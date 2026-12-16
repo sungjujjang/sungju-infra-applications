@@ -13,4 +13,4 @@ image:
 
 ingress:
   enabled: true
-  host: "netops.sungju.xyz"
+  host: "net-ops.sungju.xyz"
