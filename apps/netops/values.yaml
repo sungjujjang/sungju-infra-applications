@@ -1,6 +1,11 @@
 # Application
 replicaCount: 1
 
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 8080
+
 image:
   repository: sungjujjang/netops
   tag: "latest"
