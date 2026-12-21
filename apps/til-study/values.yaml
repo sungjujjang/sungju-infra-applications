@@ -1,0 +1,21 @@
+# Application
+replicaCount: 1
+
+image:
+  repository: sungjujjang/til-study
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+secret:
+  enabled: true
+  name: "til-study-secret"
+
+mysql:
+  enabled: true
+
+redis:
+  enabled: false
+
+ingress:
+  enabled: true
+  host: "til-study.sungju.xyz"
