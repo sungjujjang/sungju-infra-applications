@@ -3,7 +3,7 @@ replicaCount: 1
 
 image:
   repository: sungjujjang/til-study
-  tag: "20261222-005908"
+  tag: "20261222-011408"
   pullPolicy: IfNotPresent
 
 secret:
